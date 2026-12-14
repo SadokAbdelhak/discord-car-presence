@@ -43,6 +43,7 @@ Then type this and press Enter:
 python --version
 
 You should see something like Python 3.12.1. On Mac or Linux you may need python3 --version instead. If so, use python3 instead of python for the rest of this guide.
+
 ---
 #### Step 2: Create a Discord Application
 1. Go to https://discord.com/developers/applications and log in.
