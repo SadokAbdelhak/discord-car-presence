@@ -106,3 +106,4 @@ To stop it, press Ctrl+C in the terminal, or just close the terminal window.
 
 #### How It looks :
 <img width="282" height="153" alt="Screenshot 2026-12-14 012838" src="https://github.com/user-attachments/assets/7f590410-6703-47b7-90e5-b6032ddb3226" />
+*In this picture I removed the first line (Driving Geely Coolray)
